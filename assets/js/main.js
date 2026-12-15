@@ -74,6 +74,17 @@ const translations = {
     cta_split_desc: "Pesan sesi pijat privat Anda hari ini. Terapis kami siap melayani panggilan 24 jam ke seluruh tempat tinggal dan apartemen di Batam dengan perlengkapan lengkap.",
     btn_view_faq: "Pelajari Cara Pesan",
 
+    // How to Order
+    how_eyebrow: "CARA PEMESANAN",
+    how_title: "Pesan Mudah Dalam 3 Langkah Praktis",
+    how_desc: "Tanpa antre dan tanpa proses rumit. Cukup dari ponsel Anda, terapis profesional kami segera datang ke lokasi Anda.",
+    how_s1_title: "Pilih Perawatan & Chat WA",
+    how_s1_desc: "Pilih menu perawatan yang Anda inginkan, lalu hubungi WhatsApp cabang Batam atau Medan untuk cek terapis yang siap berangkat.",
+    how_s2_title: "Kirim Lokasi & Jadwal",
+    how_s2_desc: "Bagikan lokasi hotel, apartemen, atau hunian Anda beserta jam kedatangan yang diinginkan secara fleksibel 24 jam.",
+    how_s3_title: "Terapis Hadir ke Tempat Anda",
+    how_s3_desc: "Terapis profesional kami datang tepat waktu membawa perlengkapan higienis dan minyak aromaterapi pilihan lengkap.",
+
     // Testimonials
     testi_eyebrow: "ULASAN TAMU",
     testi_title: "Cerita Ketenangan Dari Mereka yang Telah Memesan",
@@ -194,6 +205,17 @@ const translations = {
     cta_split_title: "Allow yourself a moment of pure stillness.",
     cta_split_desc: "Schedule your private wellness session today. Our therapists are on standby 24/7 across Batam residences and apartments with full equipment.",
     btn_view_faq: "How to Order",
+
+    // How to Order
+    how_eyebrow: "HOW TO ORDER",
+    how_title: "Easy Booking in 3 Simple Steps",
+    how_desc: "No waiting rooms and no hassle. Directly from your phone, our certified therapist arrives at your place.",
+    how_s1_title: "Select Treatment & Chat WA",
+    how_s1_desc: "Choose your preferred treatment and message our Batam or Medan WhatsApp concierge to check standby therapists.",
+    how_s2_title: "Share Location & Schedule",
+    how_s2_desc: "Send your hotel, apartment, or residence pin along with your preferred arrival time, available 24/7.",
+    how_s3_title: "Therapist Arrives at Your Door",
+    how_s3_desc: "Our professional therapist arrives promptly with full hygienic equipment and selected organic essential oils.",
 
     // Testimonials
     testi_eyebrow: "CLIENT STORIES",
