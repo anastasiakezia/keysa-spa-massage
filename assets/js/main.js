@@ -63,10 +63,10 @@ const translations = {
     s6_desc: "Totok titik wajah dan kepala untuk meredakan migrain dan segarkan aura wajah.",
     s6_tag: "Face & Vitality",
     s7_title: "Bekam Basah (Wet Cupping)",
-    s7_desc: "Pengeluaran toksin darah kotor dengan jarum steril untuk redakan pegal berat.",
+    s7_desc: "Terapi kop tradisional higienis dan steril untuk membantu meredakan pegal berat.",
     s7_tag: "Detox & Therapy",
     s8_title: "Bekam Kering (Dry Cupping)",
-    s8_desc: "Terapi hisap vakum tanpa jarum untuk atasi otot kaku dan masuk angin.",
+    s8_desc: "Terapi kop vakum lembut untuk membantu mengurai otot kaku dan meredakan masuk angin.",
     s8_tag: "Pain Relief",
 
     // Split CTA Banner
@@ -184,10 +184,10 @@ const translations = {
     s6_desc: "Facial acupoint stimulation to relieve headaches and refresh skin vitality.",
     s6_tag: "Face & Vitality",
     s7_title: "Wet Cupping Therapy (Hijama)",
-    s7_desc: "Sterile therapeutic cupping to extract toxins and ease deep muscle tension.",
+    s7_desc: "Hygienic traditional cupping therapy to ease deep muscle tension and restore vitality.",
     s7_tag: "Detox & Therapy",
     s8_title: "Dry Cupping Therapy",
-    s8_desc: "Needle-free vacuum suction to release stiff muscle knots and relieve chills.",
+    s8_desc: "Gentle vacuum cupping therapy to release stiff muscles and restore comfort.",
     s8_tag: "Pain Relief",
 
     // Split CTA Banner
