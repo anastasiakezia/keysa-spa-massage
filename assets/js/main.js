@@ -12,7 +12,7 @@ const translations = {
     // Nav
     nav_home: "Beranda",
     nav_philosophy: "Filosofi",
-    nav_services: "Menu Perawatan",
+    nav_services: "Menu Layanan",
     nav_testimonials: "Testimoni",
     nav_area: "Area Layanan",
     nav_faq: "FAQ",
@@ -41,7 +41,7 @@ const translations = {
     philo_body: "Anda tidak perlu repot menembus kemacetan kota atau antre di ruang tunggu. Cukup tentukan jadwal yang Anda inginkan, terapis profesional kami segera hadir membawa atmosfer ketenangan, perlengkapan higienis, dan minyak aromaterapi pilihan langsung ke tempat Anda.",
 
     // Curated Services
-    services_eyebrow: "PILIHAN PERAWATAN",
+    services_eyebrow: "PILIHAN LAYANAN",
     services_title: "Sentuhan Relaksasi Dari Kepala Hingga Ujung Kaki",
     btn_consult_all: "Konsultasi Paket WA",
     s1_title: "Traditional Body Massage",
@@ -78,8 +78,8 @@ const translations = {
     how_eyebrow: "CARA PEMESANAN",
     how_title: "Pesan Mudah Dalam 3 Langkah Praktis",
     how_desc: "Tanpa antre dan tanpa proses rumit. Cukup dari ponsel Anda, terapis profesional kami segera datang ke lokasi Anda.",
-    how_s1_title: "Pilih Perawatan & Chat WA",
-    how_s1_desc: "Pilih menu perawatan yang Anda inginkan, lalu hubungi WhatsApp cabang Batam atau Medan untuk cek terapis yang siap berangkat.",
+    how_s1_title: "Pilih Layanan & Chat WA",
+    how_s1_desc: "Pilih menu layanan yang Anda inginkan, lalu hubungi WhatsApp cabang Batam atau Medan untuk cek terapis yang siap berangkat.",
     how_s2_title: "Kirim Lokasi & Jadwal",
     how_s2_desc: "Bagikan lokasi hotel, apartemen, atau hunian Anda beserta jam kedatangan yang diinginkan secara fleksibel 24 jam.",
     how_s3_title: "Terapis Hadir ke Tempat Anda",
