@@ -24,6 +24,7 @@ const translations = {
     hero_desc: "Layanan spa dan massage panggilan terpercaya di Batam & Medan. Rasakan kenyamanan relaksasi standar resort bintang lima langsung di dalam ketenangan kamar atau hunian pribadi Anda.",
     btn_hero_cta: "Reservasi via WhatsApp",
     btn_explore: "Lihat Menu Layanan",
+    hero_rating_count: "78+ Ulasan Google",
     hero_notice: "Siap antar 24 jam ke seluruh wilayah Kota Batam & Kota Medan",
 
     // Sanctuary Pillars (Trust)
@@ -156,6 +157,7 @@ const translations = {
     hero_desc: "Trusted in-room spa and massage service in Batam & Medan. Experience 5-star resort wellness delivered directly to the tranquility of your private room or residence.",
     btn_hero_cta: "Book via WhatsApp",
     btn_explore: "Explore Treatment Menu",
+    hero_rating_count: "78+ Google Reviews",
     hero_notice: "Prompt 24/7 delivery across Batam City & Medan City",
 
     // Sanctuary Pillars (Trust)

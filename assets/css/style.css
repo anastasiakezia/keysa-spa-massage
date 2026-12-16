@@ -534,8 +534,38 @@ button {
   display: flex;
   align-items: center;
   gap: 1rem;
-  margin-bottom: 2rem;
+  margin-bottom: 1.35rem;
   flex-wrap: wrap;
+}
+
+.hero-rating-wrap {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.hero-rating-pill {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.45rem 0.95rem;
+  background: #FAF8F4;
+  border: 1px solid var(--border-gold);
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(35, 31, 28, 0.04);
+  transition: var(--transition);
+}
+
+.hero-rating-pill:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-terracotta);
+  box-shadow: 0 6px 16px rgba(35, 31, 28, 0.08);
+}
+
+.hero-rating-sep {
+  color: rgba(74, 62, 53, 0.35);
+  font-weight: 700;
 }
 
 .hero-notice {
@@ -1602,6 +1632,10 @@ button {
   }
   
   .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-rating-wrap {
     justify-content: center;
   }
   
