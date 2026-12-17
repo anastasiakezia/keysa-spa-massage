@@ -521,6 +521,23 @@ function initStickyHeader() {
   onScroll();
 }
 
+function initAnalyticsTracking() {
+  document.addEventListener("click", (e) => {
+    if (e.defaultPrevented || typeof window.gtag !== "function") return;
+    const link = e.target.closest("a[href]");
+    if (!link) return;
+
+    const href = link.href || "";
+    if (href.includes("wa.me/6282274139972")) {
+      window.gtag("event", "klik_wa_batam", { send_to: "G-YW8EH7ELD8" });
+    } else if (href.includes("wa.me/6285658282519")) {
+      window.gtag("event", "klik_wa_medan", { send_to: "G-YW8EH7ELD8" });
+    } else if (href.includes("maps.app.goo.gl")) {
+      window.gtag("event", "klik_google_maps", { send_to: "G-YW8EH7ELD8" });
+    }
+  });
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   // Set initial language from storage or default to id
   const savedLang = localStorage.getItem("keysa_lang") || "id";
@@ -531,6 +548,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Initialize Sticky Header Shrink
   initStickyHeader();
+
+  // Initialize GA4 Outbound Click Tracking
+  initAnalyticsTracking();
 
   // Initialize FAQ Accordion
   initFAQ();
